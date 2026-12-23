@@ -1,0 +1,94 @@
+[
+  {
+    "count": 138,
+    "height": 172,
+    "width": 145,
+    "columns": 12,
+    "focus": 85,
+    "key": "brain",
+    "title": "Whole tumour",
+    "modality": "FLAIR MRI",
+    "caseId": "BraTS19_CBICA_BGR_1",
+    "dataset": "BraTS 2019",
+    "shape": [
+      138,
+      172,
+      145
+    ],
+    "axis": 0,
+    "panels": [
+      {
+        "kind": "input",
+        "url": "/showcase/brain.webp"
+      },
+      {
+        "kind": "baseline",
+        "url": "/showcase/brain-baseline.png",
+        "dice": 0.8516716628171737,
+        "model": "T-BASE-B2"
+      },
+      {
+        "kind": "cps",
+        "url": "/showcase/brain-cps.png",
+        "dice": 0.8756107870487784,
+        "model": "T-CPS-B2"
+      },
+      {
+        "kind": "reference",
+        "url": "/showcase/brain-reference.png"
+      }
+    ],
+    "cohort": {
+      "cases": 60,
+      "baseline": 0.7547508248891606,
+      "cps": 0.7734137790744018,
+      "budget": "2/248"
+    }
+  },
+  {
+    "count": 88,
+    "height": 209,
+    "width": 140,
+    "columns": 12,
+    "focus": 54,
+    "key": "atrium",
+    "title": "Left atrial cavity",
+    "modality": "Cardiac MRI",
+    "caseId": "V0MZOWJ6MU3RMRCV9EXR",
+    "dataset": "LA Dataset",
+    "shape": [
+      209,
+      140,
+      88
+    ],
+    "axis": 2,
+    "panels": [
+      {
+        "kind": "input",
+        "url": "/showcase/atrium.webp"
+      },
+      {
+        "kind": "baseline",
+        "url": "/showcase/atrium-baseline.png",
+        "dice": 0.8232578803563099,
+        "model": "T-BASE-L2"
+      },
+      {
+        "kind": "cps",
+        "url": "/showcase/atrium-cps.png",
+        "dice": 0.8647610828527967,
+        "model": "T-CPS-L2"
+      },
+      {
+        "kind": "reference",
+        "url": "/showcase/atrium-reference.png"
+      }
+    ],
+    "cohort": {
+      "cases": 20,
+      "baseline": 0.725165170725552,
+      "cps": 0.7578382994073533,
+      "budget": "2/73"
+    }
+  }
+]

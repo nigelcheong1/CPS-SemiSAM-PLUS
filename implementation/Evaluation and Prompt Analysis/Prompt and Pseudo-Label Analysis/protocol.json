@@ -1,0 +1,86 @@
+{
+  "scope": "Final-model eval-mode validation centre patches; no model or hyperparameter selection",
+  "sam_sha256": "899a46d04d3b70f723282ceb489149373558bf0aaba389a346f5ab57da5cdd3c",
+  "jobs": [
+    {
+      "id": "PA-B2",
+      "source_run": "E18",
+      "dataset": "BraTS2019",
+      "original_checkpoint_sha256": "25de82d01339b6349a1e458ce0a3c4333770fdea81e894caa3564fa37811c53f",
+      "original_selected_iteration": 29600,
+      "parameters": {
+        "generalist": "SAM-Med3D-turbo",
+        "model": "cps_unet_3D",
+        "max_iterations": 30000,
+        "stop_iterations": null,
+        "cps_uniform_reliability_base": false,
+        "batch_size": 2,
+        "deterministic": 1,
+        "base_lr": 0.01,
+        "patch_size": [
+          128,
+          128,
+          128
+        ],
+        "seed": 1337,
+        "labeled_bs": 1,
+        "labeled_num": 2,
+        "ema_decay": 0.99,
+        "consistency": 0.1,
+        "consistency_rampup": 200.0,
+        "cps_boundary_weight": 0.1,
+        "cps_loss_weight": 0.2,
+        "cps_warmup_iterations": 1000,
+        "cps_stable_weight": 0.1,
+        "cps_fragile_weight": 0,
+        "cps_counterfactual_weight": 0.01,
+        "cps_confidence_min": 0.45,
+        "cps_uncertainty_threshold": 0.55,
+        "cps_agreement_threshold": 0.6,
+        "cps_disagreement_threshold": 0.25,
+        "cps_max_valid_prompts": 5,
+        "cps_counterfactual": true
+      }
+    },
+    {
+      "id": "PA-L2",
+      "source_run": "NF-L2",
+      "dataset": "LA",
+      "original_checkpoint_sha256": "5a9b9381a3527d96332efb2cfc4382d113e691ee2abd660c856ac8a36705dff6",
+      "original_selected_iteration": 23000,
+      "parameters": {
+        "generalist": "SAM-Med3D-turbo",
+        "model": "cps_unet_3D",
+        "max_iterations": 30000,
+        "stop_iterations": null,
+        "cps_uniform_reliability_base": false,
+        "batch_size": 2,
+        "deterministic": 1,
+        "base_lr": 0.01,
+        "patch_size": [
+          128,
+          128,
+          128
+        ],
+        "seed": 1337,
+        "labeled_bs": 1,
+        "ema_decay": 0.99,
+        "consistency": 0.1,
+        "consistency_rampup": 200.0,
+        "cps_boundary_weight": 0.1,
+        "cps_loss_weight": 0.2,
+        "cps_warmup_iterations": 1000,
+        "cps_stable_weight": 0.1,
+        "cps_fragile_weight": 0.0,
+        "cps_counterfactual_weight": 0.01,
+        "cps_confidence_min": 0.45,
+        "cps_uncertainty_threshold": 0.55,
+        "cps_agreement_threshold": 0.6,
+        "cps_disagreement_threshold": 0.25,
+        "cps_max_valid_prompts": 5,
+        "cps_counterfactual": true,
+        "labeled_num": 2
+      }
+    }
+  ]
+}

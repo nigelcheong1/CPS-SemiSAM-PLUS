@@ -1,0 +1,10 @@
+# Install the matching CUDA build of PyTorch and torchvision first (see README).
+numpy==2.2.6
+scipy==1.15.3
+h5py==3.16.0
+SimpleITK==2.5.5
+MedPy==0.5.2
+nibabel==5.4.2
+Pillow==12.3.0
+tensorboardX==2.6.5
+tqdm==4.67.1

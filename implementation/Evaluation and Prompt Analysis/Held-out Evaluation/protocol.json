@@ -1,0 +1,167 @@
+{
+  "inference": {
+    "patch_size": [
+      128,
+      128,
+      128
+    ],
+    "stride_xy": 64,
+    "stride_z": 64,
+    "num_classes": 2,
+    "postprocessing": "none",
+    "augmentation": "none",
+    "precision": "float32",
+    "seed": 1337
+  },
+  "metric_policy": {
+    "aggregation": "unweighted per-patient macro-average",
+    "distance_units": "unit-grid voxels",
+    "asd_direction": "prediction surface to reference surface",
+    "both_empty": "Dice/Jaccard 1; HD95/ASD 0",
+    "one_empty": "Dice/Jaccard 0; HD95/ASD max(FOV diagonal, 1); explicitly flagged",
+    "raw_surface_distances": "MedPy distances on nonempty pairs; null if either surface is empty",
+    "paper_nonempty_equivalence": true
+  },
+  "jobs": [
+    {
+      "id": "T-ABL-A1",
+      "source_run": "NF-A1",
+      "kind": "ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "e39289f6cd8a55aecf4efb3bc9e73e9a1b3da7d56b992f7effd25529166461e6",
+      "original_selected_iteration": 18400
+    },
+    {
+      "id": "T-ABL-A2",
+      "source_run": "NF-A2",
+      "kind": "ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "1814eaee4b322a2cd2064e5c22880148ddb03681785044f7d98ac25fe9dc3476",
+      "original_selected_iteration": 28400
+    },
+    {
+      "id": "T-ABL-A3",
+      "source_run": "NF-A3",
+      "kind": "ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "79d7bfb4feb840c8d6a824c1cb459ac0351f8d2485327890bd88726a6f521c38",
+      "original_selected_iteration": 10400
+    },
+    {
+      "id": "T-ABL-A4",
+      "source_run": "NF-A4",
+      "kind": "ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "d10fe749716ad25fe3bae309412be3ae035299f07098dfa5da556ecb60778431",
+      "original_selected_iteration": 29600
+    },
+    {
+      "id": "T-ABL-A5",
+      "source_run": "D08",
+      "kind": "ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "72ca79a80a097594d2401d5892bd099276a1c38738853d6645a7fc1e500fc6f4",
+      "original_selected_iteration": 29800
+    },
+    {
+      "id": "T-ABL-JOINT",
+      "source_run": "D20",
+      "kind": "joint_ablation",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "775943dd71d591d1671f44cc5367f925c8563496dbae198baaf895e5bcaa214a",
+      "original_selected_iteration": 29600
+    },
+    {
+      "id": "T-CPS-B1",
+      "source_run": "NF-B1",
+      "kind": "main",
+      "dataset": "BraTS2019",
+      "labelled": 1,
+      "unlabelled": 249,
+      "original_checkpoint_sha256": "cf950c453a5abe647bd6fba0e91065c7417d51e9ba831804fa784a746bae499e",
+      "original_selected_iteration": 25600
+    },
+    {
+      "id": "T-CPS-B2",
+      "source_run": "E18",
+      "kind": "main",
+      "dataset": "BraTS2019",
+      "labelled": 2,
+      "unlabelled": 248,
+      "original_checkpoint_sha256": "25de82d01339b6349a1e458ce0a3c4333770fdea81e894caa3564fa37811c53f",
+      "original_selected_iteration": 29600
+    },
+    {
+      "id": "T-CPS-B3",
+      "source_run": "NF-B3",
+      "kind": "main",
+      "dataset": "BraTS2019",
+      "labelled": 3,
+      "unlabelled": 247,
+      "original_checkpoint_sha256": "0af73ea01459febbdfc10964f62df3a830678f9ba3cc610cc21022a9988dc1ab",
+      "original_selected_iteration": 11200
+    },
+    {
+      "id": "T-CPS-B5",
+      "source_run": "NF-B5",
+      "kind": "main",
+      "dataset": "BraTS2019",
+      "labelled": 5,
+      "unlabelled": 245,
+      "original_checkpoint_sha256": "676da99e5e4702ff363526532469ff81e421dd61f748c0a256b52fb9c5b8b6d2",
+      "original_selected_iteration": 12600
+    },
+    {
+      "id": "T-CPS-L1",
+      "source_run": "NF-L1",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 1,
+      "unlabelled": 74,
+      "original_checkpoint_sha256": "5063d50bde34731269962cf58fe00519242e8429daa2580fa93e62950fcbb965",
+      "original_selected_iteration": 18200
+    },
+    {
+      "id": "T-CPS-L2",
+      "source_run": "NF-L2",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 2,
+      "unlabelled": 73,
+      "original_checkpoint_sha256": "5a9b9381a3527d96332efb2cfc4382d113e691ee2abd660c856ac8a36705dff6",
+      "original_selected_iteration": 23000
+    },
+    {
+      "id": "T-CPS-L3",
+      "source_run": "NF-L3",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 3,
+      "unlabelled": 72,
+      "original_checkpoint_sha256": "e83fece72ca4d9895361b01d9293193d2f0f98cd6deb40ff7ccdb14ae80a3895",
+      "original_selected_iteration": 13400
+    },
+    {
+      "id": "T-CPS-L5",
+      "source_run": "NF-L5",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 5,
+      "unlabelled": 70,
+      "original_checkpoint_sha256": "48c5d169711837f45a971102f51b84e67fc4e1ea5d2ea28858ec7176577b23f5",
+      "original_selected_iteration": 21800
+    }
+  ]
+}

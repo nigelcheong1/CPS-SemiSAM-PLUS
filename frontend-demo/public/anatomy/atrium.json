@@ -1,0 +1,34 @@
+{
+  "caseId": "V0MZOWJ6MU3RMRCV9EXR",
+  "axis": 2,
+  "grid": [
+    209,
+    140,
+    88
+  ],
+  "width": 140,
+  "height": 209,
+  "columns": 5,
+  "sliceCount": 88,
+  "indices": [
+    42,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68
+  ],
+  "focus": 54,
+  "unit": 0.004784688995215311,
+  "focusDepth": 0.050239234449760764,
+  "alignmentPoints": 2622,
+  "maxSliceErrorVoxels": 0.0
+}

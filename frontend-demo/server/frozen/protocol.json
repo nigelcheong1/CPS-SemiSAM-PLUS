@@ -1,0 +1,222 @@
+{
+  "inference": {
+    "patch_size": [
+      128,
+      128,
+      128
+    ],
+    "stride_xy": 64,
+    "stride_z": 64,
+    "num_classes": 2,
+    "postprocessing": "none",
+    "augmentation": "none",
+    "precision": "float32",
+    "seed": 1337
+  },
+  "source_files": {
+    "sources/cps/networks/unet_3D.py": "7095cc24db52a495b98daf4c63e6a00c859550f6988099e2edaf3618f556f43b",
+    "sources/baseline/networks/unet_3D.py": "665ceff184005d2521b2a977d6fcf5a75f95e92cd7b9a0677cbade4bf2d79900",
+    "sources/cps/networks/cps_unet_3D.py": "108a928ceeeed7926f675e4cb16751675cb5bcfc0564e6290ed8d6e633f4fcdd",
+    "sources/cps/networks/utils.py": "bfc6c03c0e391ec1bdf3e9d4c94d79eb3d80f41f8df59dc353f37b846832a389",
+    "sources/baseline/networks/utils.py": "e9fa0fcda2f42a100281e442acf5b4e674004cae5e8a5ad83b4fe4236f039846",
+    "sources/cps/networks/networks_other.py": "e55d4072678a05c22290f36c89b298310ff6e15576b9bef3b70fc0f208cb7bfa",
+    "sources/baseline/networks/networks_other.py": "a1a84a44358a4696ce3ba58501393481794e99a64e1640a36f04b7f595a8d0ef",
+    "sources/cps/val_3D.py": "4bdf7b639831d5c325d70730ade93cfece72088e4db1de29c47415881837beb6",
+    "sources/baseline/val_3D.py": "80c83012536ef0b900cf68181cc6d284d5eba0a16e35cb5be97c93b89d2353bd",
+    "evaluation_metrics.py": "a9e59a052bfe31f33563e540a55f4601a727fceaa9eb037fba49a252a03ca807"
+  },
+  "jobs": [
+    {
+      "id": "T-BASE-B1",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 1,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-B1.pth",
+        "sha256": "b50fad5ae4e7e795eb5af59af006dfd28d71d31c5a2c5f56fd052f26b27883b0"
+      }
+    },
+    {
+      "id": "T-BASE-B3",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 3,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-B3.pth",
+        "sha256": "895ee25e47c88a1ccec8fa3eaa94ea6aa904bb8a2fa4b47787209540ec00208b"
+      }
+    },
+    {
+      "id": "T-BASE-L1",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 1,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-L1.pth",
+        "sha256": "293e1fa632536152526f8ba22c17d0084ccf8a4457fc94253f5dcf293ed5ddc8"
+      }
+    },
+    {
+      "id": "T-CPS-B1",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 1,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-B1.pth",
+        "sha256": "cf950c453a5abe647bd6fba0e91065c7417d51e9ba831804fa784a746bae499e"
+      }
+    },
+    {
+      "id": "T-CPS-B2",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 2,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-B2.pth",
+        "sha256": "25de82d01339b6349a1e458ce0a3c4333770fdea81e894caa3564fa37811c53f"
+      }
+    },
+    {
+      "id": "T-CPS-B5",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 5,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-B5.pth",
+        "sha256": "676da99e5e4702ff363526532469ff81e421dd61f748c0a256b52fb9c5b8b6d2"
+      }
+    },
+    {
+      "id": "T-CPS-L2",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 2,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-L2.pth",
+        "sha256": "5a9b9381a3527d96332efb2cfc4382d113e691ee2abd660c856ac8a36705dff6"
+      }
+    },
+    {
+      "id": "T-BASE-B2",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 2,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-B2.pth",
+        "sha256": "0f84f62162bff0764b05d47c8d940aeedf2a5988acd360507a5b6f4b12bb39de"
+      }
+    },
+    {
+      "id": "T-BASE-B5",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 5,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-B5.pth",
+        "sha256": "70fd038dac84a74a9423d702834c244e8714e718f01fc886ef16a1c26de803ff"
+      }
+    },
+    {
+      "id": "T-BASE-L2",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 2,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-L2.pth",
+        "sha256": "3eec01310100f10d71f758943f0011bb88d4a00f627076467b59ba8d976f6986"
+      }
+    },
+    {
+      "id": "T-BASE-L3",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 3,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-L3.pth",
+        "sha256": "50750ed670ba4f6a3ef6a16131cd0f0c740299af20ccb65dfa61ad1ba17355e6"
+      }
+    },
+    {
+      "id": "T-BASE-L5",
+      "family": "baseline",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 5,
+      "model": "unet_3D",
+      "checkpoint": {
+        "file": "T-BASE-L5.pth",
+        "sha256": "b7fc57e05fe3cbff0d8550649414c5ac4332d73c0141c266f3d7448d43968d23"
+      }
+    },
+    {
+      "id": "T-CPS-B3",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "BraTS",
+      "labelled": 3,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-B3.pth",
+        "sha256": "0af73ea01459febbdfc10964f62df3a830678f9ba3cc610cc21022a9988dc1ab"
+      }
+    },
+    {
+      "id": "T-CPS-L1",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 1,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-L1.pth",
+        "sha256": "5063d50bde34731269962cf58fe00519242e8429daa2580fa93e62950fcbb965"
+      }
+    },
+    {
+      "id": "T-CPS-L3",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 3,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-L3.pth",
+        "sha256": "e83fece72ca4d9895361b01d9293193d2f0f98cd6deb40ff7ccdb14ae80a3895"
+      }
+    },
+    {
+      "id": "T-CPS-L5",
+      "family": "cps",
+      "kind": "main",
+      "dataset": "LA",
+      "labelled": 5,
+      "model": "cps_unet_3D",
+      "checkpoint": {
+        "file": "T-CPS-L5.pth",
+        "sha256": "48c5d169711837f45a971102f51b84e67fc4e1ea5d2ea28858ec7176577b23f5"
+      }
+    }
+  ]
+}

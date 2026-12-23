@@ -1,0 +1,4 @@
+# Preserve the original bytes of the frozen inference sources checked at runtime.
+frontend-demo/server/frozen/sources/** -text
+frontend-demo/server/frozen/evaluation_metrics.py -text
+checkpoints/*.pth binary
