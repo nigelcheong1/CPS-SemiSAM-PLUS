@@ -21,11 +21,11 @@ CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset an
 Sign in with an account that can access this repository. Click **Code → Download ZIP**, then extract it. Open a terminal in the extracted folder that contains this README. On Windows, open the folder in File Explorer and choose **Open in Terminal**. If you already have Git, you can run:
 
 ```sh
-git clone https://github.com/nigelcheong1/CPS-SemiSAM-.git
-cd CPS-SemiSAM-
+git clone https://github.com/nigelcheong1/CPS-SemiSAM-PLUS.git
+cd CPS-SemiSAM-PLUS
 ```
 
-The download includes the 16 live-demo checkpoints and six ablation checkpoints in [`checkpoints/`](checkpoints/README.md).
+The ZIP is about 475 MiB and includes the 16 live-demo checkpoints and six ablation checkpoints in [`checkpoints/`](checkpoints/README.md).
 
 ### 2. Open the showcase without a GPU
 
@@ -42,15 +42,29 @@ In a Linux or macOS terminal, use `npm` in place of `npm.cmd`. Open [the showcas
 
 ### 3. Run live segmentation on an NVIDIA GPU
 
-Start in `frontend-demo`. On Windows, create a Python 3.11 environment:
+Start in `frontend-demo`. If you skipped the GPU-free preview, build the frontend first:
 
 ```powershell
-py -3.11 -m venv .venv
-$python = ".\.venv\Scripts\python.exe"
+npm.cmd ci
+npm.cmd run build
+```
+
+In the same PowerShell window, create a Python 3.11 environment in your local app data. This keeps PyTorch's installation path short even if the ZIP is extracted several folders deep.
+
+```powershell
+$venv = Join-Path $env:LOCALAPPDATA "CPS-SemiSAM\demo-venv"
+py -3.11 -m venv $venv
+$python = Join-Path $venv "Scripts\python.exe"
 & $python -m pip install -r server/requirements.txt
 ```
 
-In the [PyTorch installer](https://pytorch.org/get-started/locally/), select your operating system, **Pip**, and a CUDA build compatible with your GPU and driver. In the generated command, replace `pip`, `pip3` or `python -m pip` with `& $python -m pip` so it installs into this environment. Then run:
+Install a CUDA-enabled PyTorch build compatible with your GPU and NVIDIA driver. The following Windows example uses a roughly 1.9 GB PyTorch download and was tested with an RTX 5060 Laptop GPU:
+
+```powershell
+& $python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu130
+```
+
+For other hardware, use the [PyTorch installer](https://pytorch.org/get-started/locally/). Select your operating system, **Pip**, and a compatible CUDA build. In its command, replace `pip`, `pip3` or `python -m pip` with `& $python -m pip` to install into this environment. Then run:
 
 ```powershell
 & $python -c "import torch; print(torch.cuda.is_available())"
@@ -156,8 +170,9 @@ The thesis used Python 3.10.21, PyTorch 2.7.1 with CUDA 11.8, torchvision 0.22.1
 ```powershell
 # From the repository root
 cd implementation
-py -3.10 -m venv .venv
-$python = ".\.venv\Scripts\python.exe"
+$venv = Join-Path $env:LOCALAPPDATA "CPS-SemiSAM\training-venv"
+py -3.10 -m venv $venv
+$python = Join-Path $venv "Scripts\python.exe"
 & $python -m pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu118
 & $python -m pip install -r requirements.txt
 & $python -c "import torch; print(torch.cuda.is_available())"
