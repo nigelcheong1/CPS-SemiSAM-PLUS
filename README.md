@@ -96,7 +96,7 @@ For Linux setup, compatible MRI inputs and troubleshooting, see the [showcase gu
 
 [Open the full-size drawing](docs/images/architecture.png) · [Download the editable draw.io source](docs/images/architecture.drawio)
 
-1. A 3D U-Net specialist predicts foreground and boundaries. Labelled volumes provide segmentation and auxiliary boundary supervision.
+1. A CPS 3D U-Net specialist predicts foreground and boundaries. Labelled volumes provide segmentation and auxiliary boundary supervision.
 2. For unlabelled volumes, the specialist prediction produces five normal prompt variants and a counterfactual challenge. Frozen SAM-Med3D-Turbo generates responses for these prompts.
 3. Agreement across the normal responses and specialist uncertainty contribute to a weighted pseudo-label. Counterfactual responses help attenuate unreliable supervision.
 4. At inference time, the validation-selected specialist segments overlapping 128³ patches. The demo runs this worker locally and sends slice overlays and 3D surfaces to the browser.
