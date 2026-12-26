@@ -48,6 +48,8 @@ npm.cmd run preview
 
 On Linux or macOS, use `npm` in place of `npm.cmd`. Keep the terminal open while you browse. Press **Ctrl+C** to stop the preview. [Open the local public showcase](http://127.0.0.1:4175/#explore)
 
+If Vite reports that port 4175 is already in use, run `npm.cmd run preview -- --port 4176` (or use `npm` on Linux or macOS). If 4176 is also busy, choose another free port and open the address Vite prints. [Open the preview on port 4176](http://127.0.0.1:4176/#explore)
+
 ### Run live segmentation locally
 
 You need Node.js 24, Python 3.11, and an NVIDIA GPU with a compatible driver. Open a new PowerShell window at the repository root and build the upload demo. [Python downloads](https://www.python.org/downloads/)

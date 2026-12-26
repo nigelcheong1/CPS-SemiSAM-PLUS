@@ -18,6 +18,8 @@ This folder builds the public GitHub Pages site. It includes the five precompute
 
 Use `npm` in place of `npm.cmd` on Linux or macOS. The generated website is in `dist/`.
 
+If Vite reports that port 4175 is already in use, run `npm.cmd run preview -- --port 4176` (or use `npm` on Linux or macOS). If 4176 is also busy, choose another free port and open the address Vite prints. [Preview at port 4176](http://127.0.0.1:4176/#explore)
+
 ## Publish on GitHub Pages
 
 You need Git, Node.js 24, and write access to the repository. Clone the repo for publishing so the deploy command can find its Git remote. Use your own repository URL if you are publishing a fork.
