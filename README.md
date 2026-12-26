@@ -20,6 +20,8 @@ CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset an
 2. Choose a dataset and case. You can compare two models or label budgets with the defaults or choose your own pair.
 3. Select **Open comparison** and wait for the loading indicator to finish. Drag **Linked slice** to browse the MRI and masks. Select **Open 3D view** to rotate the segmentations and toggle layers.
 
+The online viewer opens saved results. Use the [local live demo](#run-live-segmentation-locally) to upload a scan and run a model.
+
 ### Download the repository
 
 For local use, choose **Code → Download ZIP** on GitHub and extract it. Open a terminal in the extracted folder that contains this README. On Windows, open the folder in File Explorer and choose **Open in Terminal**. [Download ZIP](https://github.com/nigelcheong1/CPS-SemiSAM-PLUS/archive/refs/heads/main.zip)
@@ -110,7 +112,7 @@ The editable TypeScript source is in `public-showcase/src/`. Its case catalogue 
 1. A CPS 3D U-Net specialist predicts foreground and boundaries. Labelled volumes provide segmentation and auxiliary boundary supervision.
 2. For unlabelled volumes, the specialist prediction produces five normal prompt variants and a counterfactual challenge. Frozen SAM-Med3D-Turbo generates responses for these prompts.
 3. Agreement across the normal responses and specialist uncertainty contribute to a weighted pseudo-label. Counterfactual responses help attenuate unreliable supervision.
-4. At inference time, the validation-selected specialist segments overlapping 128³ patches. The demo runs this worker locally and sends slice overlays and 3D surfaces to the browser.
+4. At inference time, the validation-selected specialist segments overlapping 128³ patches. The local live demo runs this worker and sends slice overlays and 3D surfaces to the browser.
 
 ## Results
 
@@ -250,7 +252,7 @@ For LA, select `PA-L2`, point `--data-root` at the prepared LA dataset, and use 
 
 - The experiments cover two MRI tasks with predefined splits and label subsets. Patient-level variation and generalization to other institutions or preprocessing pipelines require separate evaluation.
 - In the validation diagnostics, prompt agreement sometimes coincided with extensive missed tumour foreground. Agreement weights are heuristic reliability signals.
-- The showcase is a local research prototype. Interpret overlays and metrics in the prepared voxel grid. The LA 3D context placement is illustrative.
+- Interpret the research showcase overlays and metrics in the prepared voxel grid. The LA 3D context placement is illustrative.
 
 ## Citation
 
