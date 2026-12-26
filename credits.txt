@@ -36,6 +36,15 @@ https://doi.org/10.6084/m9.figshare.4214532.v5
 CC BY 4.0. Display crops, overlays and meshes are derived from the source.
 https://creativecommons.org/licenses/by/4.0/
 
+2018 Atria Segmentation Challenge
+Cardiac Atlas Project. Case V0MZOWJ6MU3RMRCV9EXR is displayed with
+permission from challenge organizer Dr. Jichao Zhao.
+https://www.cardiacatlas.org/atriaseg2018-challenge/atria-seg-data/
+Xiong Z et al. (2021). A global benchmark of algorithms for segmenting
+the left atrium from late gadolinium-enhanced cardiac magnetic resonance
+imaging. Medical Image Analysis 67, 101832.
+https://doi.org/10.1016/j.media.2020.101832
+
 Human Reference Atlas
 Heart, Male, version 1.2, Human Reference Atlas / HuBMAP.
 https://apps.humanatlas.io/kg-explorer/ref-organ/heart-male/v1.2

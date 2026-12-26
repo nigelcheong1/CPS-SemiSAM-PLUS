@@ -1,0 +1,60 @@
+{
+  "count": 88,
+  "width": 140,
+  "height": 209,
+  "columns": 10,
+  "focus": 57,
+  "key": "atrium",
+  "dataset": "LA 2018",
+  "title": "Left atrial cavity",
+  "caseId": "V0MZOWJ6MU3RMRCV9EXR",
+  "modality": "LGE cardiac MRI",
+  "shape": [
+    209,
+    140,
+    88
+  ],
+  "axis": 2,
+  "panels": [
+    {
+      "kind": "input",
+      "url": "input.webp"
+    },
+    {
+      "kind": "baseline",
+      "url": "baseline.png",
+      "dice": 0.8232578803563099,
+      "model": "T-BASE-L2"
+    },
+    {
+      "kind": "cps",
+      "url": "cps.png",
+      "dice": 0.8647610828527967,
+      "model": "T-CPS-L2"
+    },
+    {
+      "kind": "reference",
+      "url": "reference.png"
+    }
+  ],
+  "surfaces": {
+    "baseline": {
+      "url": "./surface-baseline.bin",
+      "simplified": false
+    },
+    "cps": {
+      "url": "./surface-cps.bin",
+      "simplified": false
+    },
+    "reference": {
+      "url": "./surface-reference.bin",
+      "simplified": false
+    }
+  },
+  "cohort": {
+    "cases": 20,
+    "baseline": 0.725165170725552,
+    "cps": 0.7578382994073533,
+    "budget": "2/73"
+  }
+}

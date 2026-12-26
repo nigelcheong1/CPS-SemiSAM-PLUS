@@ -10,6 +10,19 @@
     "manifest": "brats-bgr-1/case.json"
   },
   {
+    "id": "la-2018-v0m",
+    "dataset": "LA 2018",
+    "title": "V0MZOWJ6MU3RMRCV9EXR",
+    "task": "atrium",
+    "origin": "Held-out thesis case",
+    "citation": "https://www.cardiacatlas.org/atriaseg2018-challenge/atria-seg-data/",
+    "manifest": "la-2018-v0m/case.json",
+    "paper": {
+      "label": "Xiong et al. (2021) · Medical Image Analysis",
+      "url": "https://doi.org/10.1016/j.media.2020.101832"
+    }
+  },
+  {
     "id": "ucsf-0005",
     "dataset": "UCSF-PDGM",
     "title": "Case 0005",
