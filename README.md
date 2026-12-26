@@ -4,50 +4,54 @@
 
 CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset and a larger unlabelled MRI collection. A frozen medical foundation model responds to several prompts per unlabelled patch, and cross-prompt agreement helps the specialist learn from those responses. The thesis evaluates whole-tumour segmentation on BraTS 2019 FLAIR and left atrial cavity segmentation on the 2018 Left Atrium challenge.
 
-**[Open the live showcase](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/)** — Explore brain tumour and left atrium MRI cases in your browser. Compare SemiSAM+ and CPS-SemiSAM+ with expert reference masks, browse linked slices, and rotate the 3D segmentations. No sign-in or installation is needed.
+- **Open the online showcase** to compare five precomputed MRI examples in linked slices and 3D. You only need a browser. [Explore the examples](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/#explore)
+- **Run live segmentation locally** to predict masks from a supplied sample or a compatible scan on an NVIDIA GPU. [Local live demo setup](#run-live-segmentation-locally)
+- **Reproduce the experiments** to train a model, evaluate original checkpoints, or run the prompt diagnostics. [Experiment setup](#reproduce-the-experiments)
 
-[Quick start](#quick-start) · [Showcase](#showcase) · [Architecture](#architecture) · [Results](#results) · [Reproduce the experiments](#reproduce-the-experiments) · [Citation](#citation)
+[Architecture](#architecture) · [Results](#results) · [Rebuild and deploy the showcase](#rebuild-and-deploy-the-public-showcase) · [Citation](#citation)
 
 ![Evidence Atlas showing the input MRI, SemiSAM+ prediction, CPS-SemiSAM+ prediction and expert reference on the same slice](docs/images/evidence-atlas.png)
 
 ## Quick start
 
-| What you want to do | What you need |
-| --- | --- |
-| Open the [public showcase](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/) | A web browser |
-| Preview the showcase locally | [Node.js 24](https://nodejs.org/en/download) and a browser |
-| Run live segmentation | Node.js 24, [Python 3.11](https://www.python.org/downloads/), an NVIDIA GPU and compatible CUDA-enabled PyTorch |
-| Train or reproduce held-out scores | Python 3.10, NVIDIA GPU, the [prepared datasets](implementation/DATASET_LINKS.md) and the required checkpoints |
+### Open the online showcase
 
-### 1. Download the repository
+1. Open the site and select **Explore examples**. [Public showcase](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/#explore)
+2. Choose a dataset and case. You can compare two models or label budgets with the defaults or choose your own pair.
+3. Select **Open comparison** and wait for the loading indicator to finish. Drag **Linked slice** to browse the MRI and masks. Select **Open 3D view** to rotate the segmentations and toggle layers.
 
-Sign in with an account that can access this repository. Click **Code → Download ZIP**, then extract it. Open a terminal in the extracted folder that contains this README. On Windows, open the folder in File Explorer and choose **Open in Terminal**. If you already have Git, you can run:
+### Download the repository
+
+For local use, choose **Code → Download ZIP** on GitHub and extract it. Open a terminal in the extracted folder that contains this README. On Windows, open the folder in File Explorer and choose **Open in Terminal**. [Download ZIP](https://github.com/nigelcheong1/CPS-SemiSAM-PLUS/archive/refs/heads/main.zip)
+
+If you have Git installed, you can clone the repository instead.
 
 ```sh
 git clone https://github.com/nigelcheong1/CPS-SemiSAM-PLUS.git
 cd CPS-SemiSAM-PLUS
 ```
 
-The ZIP is about 475 MiB and includes the 16 live-demo checkpoints and six ablation checkpoints in [`checkpoints/`](checkpoints/README.md).
+The download includes the source for the public showcase, 22 specialist checkpoints, and sample inputs for the local live demo. [Checkpoint guide](checkpoints/README.md) · [Sample input guide](samples/README.md)
 
-### 2. Open the showcase without a GPU
+### Preview the public showcase locally
 
-In PowerShell, from the repository root:
+Install Node.js 24. From the repository root, run these commands in PowerShell. [Node.js downloads](https://nodejs.org/en/download)
+
+```powershell
+cd public-showcase
+npm.cmd ci
+npm.cmd run build
+npm.cmd run preview
+```
+
+On Linux or macOS, use `npm` in place of `npm.cmd`. Keep the terminal open while you browse. Press **Ctrl+C** to stop the preview. [Open the local public showcase](http://127.0.0.1:4175/#explore)
+
+### Run live segmentation locally
+
+You need Node.js 24, Python 3.11, and an NVIDIA GPU with a compatible driver. Open a new PowerShell window at the repository root and build the upload demo. [Python downloads](https://www.python.org/downloads/)
 
 ```powershell
 cd frontend-demo
-npm.cmd ci
-npm.cmd run build
-npm.cmd exec -- vite preview --host 127.0.0.1 --port 4764 --strictPort
-```
-
-In a Linux or macOS terminal, use `npm` in place of `npm.cmd`. Open [the showcase](http://127.0.0.1:4764/) and keep the terminal open. Select **Method**, **Evidence**, or **Labels**. The **Live demo** panel reports that the inference service is unavailable in this preview. Press **Ctrl+C** in the terminal to stop it before starting the live server on the same port.
-
-### 3. Run live segmentation on an NVIDIA GPU
-
-Start in `frontend-demo`. If you skipped the GPU-free preview, build the frontend first:
-
-```powershell
 npm.cmd ci
 npm.cmd run build
 ```
@@ -75,18 +79,25 @@ For other hardware, use the [PyTorch installer](https://pytorch.org/get-started/
 & $python -m server.app --port 4764
 ```
 
-The first command should print `True`. The second prints the full path of a synthetic H5 file. Open [Live demo](http://127.0.0.1:4764/#live), leave **BraTS · Whole tumour**, **Compare both**, and **2 labelled cases** selected, upload `frontend-demo/run/synthetic-demo.h5`, and click **Run segmentation**. This generated volume exercises the upload and inference workflow. Use a prepared MRI and matching reference to inspect anatomical results and case Dice.
+The first command should print `True`. The second prints the full path of a synthetic H5 file. To test the upload and inference workflow with that file, choose **BraTS · Whole tumour**, leave **Compare both** and **2 labelled cases** selected, drop in the H5, and select **Run segmentation**. [Open the local live demo](http://127.0.0.1:4764/#live)
 
-For Linux setup, compatible MRI inputs and troubleshooting, see the [showcase guide](frontend-demo/README.md).
+To try real MRI samples, choose **BraTS · Whole tumour** for the UCSF-PDGM sample or **LA · Left atrial cavity** for the cDEMRIS sample. The supplied H5 files include the expert mask. For NIfTI, upload the MRI and add its paired mask under **Expert label (optional)**. [Download the sample files and follow the upload steps](samples/README.md)
+
+For Linux setup, supported input formats and troubleshooting, use the local demo guide. [Live demo guide](frontend-demo/README.md)
+
+## Rebuild and deploy the public showcase
+
+The editable TypeScript source is in `public-showcase/src/`. Its case catalogue and precomputed images, masks, and 3D meshes are in `public-showcase/public/`. The local preview above builds the same static application that GitHub Pages serves. Maintainers with write access can publish the build to `gh-pages` by running `npm run deploy` inside `public-showcase/`. [Full GitHub Pages instructions](public-showcase/README.md#publish-on-github-pages)
 
 ## Showcase
 
 | View | What you can inspect |
 | --- | --- |
 | **Method** | A walkthrough of prompt responses, pseudo-label construction and specialist inference |
-| **Evidence** | Synchronized MRI, baseline, CPS and expert reference panels for one saved case from each dataset |
+| **Evidence** | Synchronized MRI, baseline, CPS and expert reference panels for a brain example and an atrial example |
 | **Labels** | All four annotation budgets, cohort means and paired case-level Dice |
-| **Live demo** | Local prediction from a compatible H5, NIfTI or NRRD scan, with linked slices and a 3D view |
+| **Explore examples** | Public case and model selectors, linked slices and 3D views for five precomputed comparisons |
+| **Live demo** | Local CUDA prediction from a compatible H5, NIfTI or NRRD scan, with linked slices and a 3D view |
 
 ![Live Demo controls for uploading a volume and choosing the task, models and label budget](docs/images/live-demo.png)
 
@@ -229,7 +240,9 @@ For LA, select `PA-L2`, point `--data-root` at the prepared LA dataset, and use 
 | Path | Contents |
 | --- | --- |
 | [`implementation/`](implementation/) | Training source, prepared-data protocols, experiment configs, evaluation and diagnostics |
+| [`public-showcase/`](public-showcase/) | Editable static site, case catalogue and precomputed viewer assets |
 | [`frontend-demo/`](frontend-demo/) | TypeScript and Three.js showcase, FastAPI service and frozen specialist source |
+| [`samples/`](samples/) | Prepared MRI scans and masks for trying the local live demo |
 | [`checkpoints/`](checkpoints/) | Original validation-selected specialist and comparator weights |
 | [`docs/`](docs/) | Architecture drawing, demo screenshots and machine-readable benchmark results |
 

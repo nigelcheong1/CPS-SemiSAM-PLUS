@@ -1,0 +1,148 @@
+{
+  "count": 132,
+  "width": 135,
+  "height": 156,
+  "columns": 10,
+  "focus": 81,
+  "key": "brain",
+  "dataset": "UCSF-PDGM",
+  "title": "Whole tumour",
+  "caseId": "02_UCSF-PDGM_External_0005",
+  "modality": "FLAIR MRI",
+  "shape": [
+    132,
+    156,
+    135
+  ],
+  "axis": 0,
+  "panels": [
+    {
+      "kind": "input",
+      "url": "input.webp"
+    },
+    {
+      "kind": "baseline",
+      "url": "baseline.png",
+      "dice": 0.6293572349438271,
+      "model": "T-BASE-B2"
+    },
+    {
+      "kind": "cps",
+      "url": "cps.png",
+      "dice": 0.7053402613408776,
+      "model": "T-CPS-B2"
+    },
+    {
+      "kind": "reference",
+      "url": "reference.png"
+    }
+  ],
+  "surfaces": {
+    "baseline": {
+      "url": "./surface-baseline.bin",
+      "simplified": false
+    },
+    "cps": {
+      "url": "./surface-cps.bin",
+      "simplified": false
+    },
+    "reference": {
+      "url": "./surface-reference.bin",
+      "simplified": false
+    },
+    "brain": {
+      "url": "./surface-brain.bin",
+      "simplified": false
+    }
+  },
+  "predictions": [
+    {
+      "model": "T-BASE-B1",
+      "family": "baseline",
+      "labelled": 1,
+      "dice": 0.464612380528245,
+      "url": "models/T-BASE-B1.png",
+      "surface": {
+        "url": "models/T-BASE-B1.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B1",
+      "family": "cps",
+      "labelled": 1,
+      "dice": 0.5941638975991014,
+      "url": "models/T-CPS-B1.png",
+      "surface": {
+        "url": "models/T-CPS-B1.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B2",
+      "family": "baseline",
+      "labelled": 2,
+      "dice": 0.6293572349438271,
+      "url": "baseline.png",
+      "surface": {
+        "url": "./surface-baseline.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B2",
+      "family": "cps",
+      "labelled": 2,
+      "dice": 0.7053402613408776,
+      "url": "cps.png",
+      "surface": {
+        "url": "./surface-cps.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B3",
+      "family": "baseline",
+      "labelled": 3,
+      "dice": 0.592979238672968,
+      "url": "models/T-BASE-B3.png",
+      "surface": {
+        "url": "models/T-BASE-B3.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B3",
+      "family": "cps",
+      "labelled": 3,
+      "dice": 0.5961285289385148,
+      "url": "models/T-CPS-B3.png",
+      "surface": {
+        "url": "models/T-CPS-B3.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B5",
+      "family": "baseline",
+      "labelled": 5,
+      "dice": 0.5465249348167199,
+      "url": "models/T-BASE-B5.png",
+      "surface": {
+        "url": "models/T-BASE-B5.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B5",
+      "family": "cps",
+      "labelled": 5,
+      "dice": 0.5753962264150944,
+      "url": "models/T-CPS-B5.png",
+      "surface": {
+        "url": "models/T-CPS-B5.bin",
+        "simplified": false
+      }
+    }
+  ]
+}

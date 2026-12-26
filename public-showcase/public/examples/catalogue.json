@@ -1,0 +1,55 @@
+[
+  {
+    "id": "brats-bgr-1",
+    "dataset": "BraTS 2019",
+    "title": "BraTS19_CBICA_BGR_1",
+    "task": "brain",
+    "origin": "Held-out thesis case",
+    "citation": "https://www.med.upenn.edu/cbica/brats2019/registration.html",
+    "evidence": true,
+    "manifest": "brats-bgr-1/case.json"
+  },
+  {
+    "id": "la-2018-v0m",
+    "dataset": "LA 2018",
+    "title": "V0MZOWJ6MU3RMRCV9EXR",
+    "task": "atrium",
+    "origin": "Held-out thesis case",
+    "citation": "https://www.cardiacatlas.org/atriaseg2018-challenge/atria-seg-data/",
+    "manifest": "la-2018-v0m/case.json",
+    "paper": {
+      "label": "Xiong et al. (2021) · Medical Image Analysis",
+      "url": "https://doi.org/10.1016/j.media.2020.101832"
+    }
+  },
+  {
+    "id": "ucsf-0005",
+    "dataset": "UCSF-PDGM",
+    "title": "Case 0005",
+    "task": "brain",
+    "origin": "Exploratory external case",
+    "citation": "https://doi.org/10.7937/tcia.bdgf-8v37",
+    "license": "CC BY 4.0",
+    "manifest": "ucsf-0005/case.json"
+  },
+  {
+    "id": "cdemris-post-p3",
+    "dataset": "cDEMRIS",
+    "title": "Post-ablation p3",
+    "task": "atrium",
+    "origin": "Exploratory external case",
+    "citation": "https://doi.org/10.6084/m9.figshare.4214532.v5",
+    "license": "CC BY 4.0",
+    "manifest": "cdemris-post-p3/case.json"
+  },
+  {
+    "id": "cdemris-post-p5",
+    "dataset": "cDEMRIS",
+    "title": "Post-ablation p5",
+    "task": "atrium",
+    "origin": "Exploratory external case",
+    "citation": "https://doi.org/10.6084/m9.figshare.4214532.v5",
+    "license": "CC BY 4.0",
+    "manifest": "cdemris-post-p5/case.json"
+  }
+]

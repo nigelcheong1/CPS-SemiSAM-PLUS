@@ -1,0 +1,57 @@
+CPS-SemiSAM+ dataset and asset credits
+
+The case images are display-windowed MRI slice atlases. Overlays and 3D
+meshes derive from the registered references and the saved model outputs.
+The site presents research visualisations on the prepared MRI grid.
+
+BraTS 2019
+Multimodal Brain Tumor Segmentation Challenge 2019, CBICA,
+University of Pennsylvania. Used for the example BraTS19_CBICA_BGR_1
+and the accompanying brain rotation. The organisers permit use with attribution.
+https://www.med.upenn.edu/cbica/brats2019/registration.html
+Menze et al. (2015). The Multimodal Brain Tumor Image Segmentation Benchmark
+(BRATS). https://doi.org/10.1109/TMI.2014.2377694
+Bakas et al. (2017). Advancing The Cancer Genome Atlas glioma MRI
+collections with expert segmentation labels and radiomic features.
+https://doi.org/10.1038/sdata.2017.117
+Bakas et al. (2018). Identifying the Best Machine Learning Algorithms
+for Brain Tumor Segmentation, Progression Assessment, and Overall Survival
+Prediction in the BRATS Challenge. https://arxiv.org/abs/1811.02629
+Related TCIA data citations:
+https://doi.org/10.7937/K9/TCIA.2017.KLXWJJ1Q
+https://doi.org/10.7937/K9/TCIA.2017.GJQ7R0EF
+
+UCSF-PDGM
+Calabrese E, Villanueva-Meyer J, Rudie J, Rauschecker A, Baid U,
+Bakas S, Cha S, Mongan J, Hess C (2022).
+The University of California San Francisco Preoperative Diffuse Glioma
+MRI (UCSF-PDGM), Version 5. The Cancer Imaging Archive.
+https://doi.org/10.7937/tcia.bdgf-8v37
+CC BY 4.0. Display crops, overlays and meshes are derived from the source.
+https://creativecommons.org/licenses/by/4.0/
+
+cDEMRIS
+Karim, Rashed (2016). CDEMRIS fibrosis scar challenge dataset, Version 5.
+https://doi.org/10.6084/m9.figshare.4214532.v5
+CC BY 4.0. Display crops, overlays and meshes are derived from the source.
+https://creativecommons.org/licenses/by/4.0/
+
+2018 Atria Segmentation Challenge
+Cardiac Atlas Project. Case V0MZOWJ6MU3RMRCV9EXR is displayed with
+permission from challenge organizer Dr. Jichao Zhao.
+https://www.cardiacatlas.org/atriaseg2018-challenge/atria-seg-data/
+Xiong Z et al. (2021). A global benchmark of algorithms for segmenting
+the left atrium from late gadolinium-enhanced cardiac magnetic resonance
+imaging. Medical Image Analysis 67, 101832.
+https://doi.org/10.1016/j.media.2020.101832
+
+Human Reference Atlas
+Heart, Male, version 1.2, Human Reference Atlas / HuBMAP.
+https://apps.humanatlas.io/kg-explorer/ref-organ/heart-male/v1.2
+CC BY 4.0. The mesh is displayed transparently for context. Its placement
+relative to the segmented cavity is illustrative.
+https://creativecommons.org/licenses/by/4.0/
+
+Fonts
+IBM Plex Sans, IBM Plex Mono and Instrument Serif are distributed under
+the SIL Open Font License. License files are in the fonts directory.

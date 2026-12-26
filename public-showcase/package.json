@@ -1,0 +1,20 @@
+{
+  "name": "cps-semisam-defense",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && vite build",
+    "preview": "vite preview --port 4175",
+    "deploy": "npm run build && node --import ./scripts/pages-environment.mjs ./node_modules/gh-pages/bin/gh-pages.js --dist dist --branch gh-pages --dotfiles"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "0.187.0",
+    "gh-pages": "6.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}

@@ -2,3 +2,7 @@
 frontend-demo/server/frozen/sources/** -text
 frontend-demo/server/frozen/evaluation_metrics.py -text
 checkpoints/*.pth binary
+
+# Preserve the checked-in bytes of the GitHub Pages inputs.
+public-showcase/index.html -text
+public-showcase/public/** -text

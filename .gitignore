@@ -4,6 +4,7 @@ __pycache__/
 node_modules/
 frontend-demo/dist/
 frontend-demo/run/
+public-showcase/dist/
 implementation/model/
 defense-samples/
 *.pth
@@ -17,6 +18,12 @@ defense-samples/
 *.nii
 *.nii.gz
 *.nrrd
+!/samples/ucsf-pdgm/case-0005.h5
+!/samples/ucsf-pdgm/case-0005-mri.nii.gz
+!/samples/ucsf-pdgm/case-0005-expert-label.nii.gz
+!/samples/cdemris/post-ablation-p3.h5
+!/samples/cdemris/post-ablation-p3-mri.nii.gz
+!/samples/cdemris/post-ablation-p3-expert-label.nii.gz
 *.zip
 .env
 .env.*

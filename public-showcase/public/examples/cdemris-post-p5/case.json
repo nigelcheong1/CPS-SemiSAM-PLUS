@@ -1,0 +1,144 @@
+{
+  "count": 168,
+  "width": 288,
+  "height": 288,
+  "columns": 10,
+  "focus": 81,
+  "key": "atrium",
+  "dataset": "cDEMRIS",
+  "title": "Left atrial cavity",
+  "caseId": "cdemris_post_p05_lge_atrium",
+  "modality": "LGE cardiac MRI",
+  "shape": [
+    288,
+    288,
+    168
+  ],
+  "axis": 2,
+  "panels": [
+    {
+      "kind": "input",
+      "url": "input.webp"
+    },
+    {
+      "kind": "baseline",
+      "url": "baseline.png",
+      "dice": 0.4328771304779651,
+      "model": "T-BASE-L2"
+    },
+    {
+      "kind": "cps",
+      "url": "cps.png",
+      "dice": 0.45759059143955644,
+      "model": "T-CPS-L2"
+    },
+    {
+      "kind": "reference",
+      "url": "reference.png"
+    }
+  ],
+  "surfaces": {
+    "baseline": {
+      "url": "./surface-baseline.bin",
+      "simplified": true
+    },
+    "cps": {
+      "url": "./surface-cps.bin",
+      "simplified": true
+    },
+    "reference": {
+      "url": "./surface-reference.bin",
+      "simplified": false
+    }
+  },
+  "predictions": [
+    {
+      "model": "T-BASE-L1",
+      "family": "baseline",
+      "labelled": 1,
+      "dice": 0.14182714716436143,
+      "url": "models/T-BASE-L1.png",
+      "surface": {
+        "url": "models/T-BASE-L1.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L1",
+      "family": "cps",
+      "labelled": 1,
+      "dice": 0.33685151120190543,
+      "url": "models/T-CPS-L1.png",
+      "surface": {
+        "url": "models/T-CPS-L1.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L2",
+      "family": "baseline",
+      "labelled": 2,
+      "dice": 0.4328771304779651,
+      "url": "baseline.png",
+      "surface": {
+        "url": "./surface-baseline.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L2",
+      "family": "cps",
+      "labelled": 2,
+      "dice": 0.45759059143955644,
+      "url": "cps.png",
+      "surface": {
+        "url": "./surface-cps.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L3",
+      "family": "baseline",
+      "labelled": 3,
+      "dice": 0.3815989789843443,
+      "url": "models/T-BASE-L3.png",
+      "surface": {
+        "url": "models/T-BASE-L3.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L3",
+      "family": "cps",
+      "labelled": 3,
+      "dice": 0.3024751658946486,
+      "url": "models/T-CPS-L3.png",
+      "surface": {
+        "url": "models/T-CPS-L3.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L5",
+      "family": "baseline",
+      "labelled": 5,
+      "dice": 0.320023977206284,
+      "url": "models/T-BASE-L5.png",
+      "surface": {
+        "url": "models/T-BASE-L5.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L5",
+      "family": "cps",
+      "labelled": 5,
+      "dice": 0.3476453575346564,
+      "url": "models/T-CPS-L5.png",
+      "surface": {
+        "url": "models/T-CPS-L5.bin",
+        "simplified": true
+      }
+    }
+  ]
+}

@@ -48,11 +48,11 @@ The browser accepts `.h5`, `.nii.gz` and self-contained raw or gzip `.nrrd`. Use
 | --- | --- |
 | `node` or `npm` is missing | Install Node.js 24, open a new terminal, then run `node --version`. Use `npm.cmd` in Windows PowerShell. |
 | Python launcher cannot find 3.11 | Install Python 3.11 and reopen your terminal. On Windows, run `py -3.11 --version`. |
-| PyTorch installation fails with a long path or a missing file inside `torch\include` on Windows | Create the environment under `$env:LOCALAPPDATA\CPS-SemiSAM\demo-venv` as shown in the [Windows quick start](../README.md#3-run-live-segmentation-on-an-nvidia-gpu). |
+| PyTorch installation fails with a long path or a missing file inside `torch\include` on Windows | Create the environment under `$env:LOCALAPPDATA\CPS-SemiSAM\demo-venv` as shown in the [Windows quick start](../README.md#run-live-segmentation-locally). |
 | Live inference reports that CUDA is unavailable | Run the CUDA check from the same environment that starts FastAPI. Install the PyTorch build that matches the GPU and driver. |
 | Checkpoint is missing | Extract or clone the complete repository. Keep the `checkpoints/` folder next to `frontend-demo/`. |
 | Site or port will not open | Stop an earlier showcase or preview with Ctrl+C. Run the build from `frontend-demo/`, then restart the service. |
-| MRI is rejected | Match the selected task to the input. For a first run, use the generated H5 sample with BraTS. |
+| MRI is rejected | Match the selected task to the input. For a first run, use the generated H5 sample with BraTS or follow the [prepared sample guide](../samples/README.md). |
 
 ## Asset credits
 
