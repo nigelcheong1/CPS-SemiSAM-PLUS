@@ -8,8 +8,8 @@
   <title>CPS-SemiSAM+ · From scan to mask</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./fonts/fonts.css">
-  <script type="module" crossorigin src="./assets/index-V1rJhMeS.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BNXjBide.css">
+  <script type="module" crossorigin src="./assets/index-CRc6_4Sg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Sjr30Be6.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -69,16 +69,24 @@
     <section class="shell atrium-feature" aria-labelledby="atrium-title">
       
       
-      <figure class="anatomy">
-        <div class="anatomy-viewport atrium-example">
-          <img src="./anatomy/atrium-example.webp" alt="Cardiac MRI slice with the predicted left atrial cavity in mint" width="288" height="288" loading="lazy">
+      <figure class="anatomy" data-heart-feature="cdemris-post-p3">
+        <div class="anatomy-viewport atrium-turntable" data-heart-stage>
+          <img data-heart-poster src="./anatomy/atrium-feature-poster.webp" alt="Mint left atrial prediction inside a transparent whole-heart atlas" width="1120" height="842" loading="lazy">
+          <p class="atrium-stage-status" data-heart-caption role="status">Opening 3D heart…</p>
         </div>
-        <figcaption><span class="anatomy-legend"><span>cDEMRIS · Post-ablation p3</span><span class="legend cps"><i aria-hidden="true"></i>Predicted cavity</span></span></figcaption>
+        <figcaption>
+          <span class="anatomy-legend">
+            <span>cDEMRIS · Post-ablation p3</span>
+            <span class="legend cps"><i aria-hidden="true"></i>Predicted cavity</span>
+          </span>
+          <button type="button" class="anatomy-motion" data-heart-motion hidden>Pause rotation</button>
+        </figcaption>
+        <span id="atrium-feature-help" class="visually-hidden">Drag or use the arrow keys to rotate, and use plus or minus to zoom. The cavity placement in the anatomical atlas is illustrative.</span>
       </figure>
       
       <header>
         <h2 id="atrium-title">Delineating the left atrial cavity</h2>
-        <p>A second specialist segments the left atrial cavity from cardiac LGE MRI. The explorer links its 3D prediction to the scan slices.</p>
+        <p>A second specialist segments the left atrial cavity from cardiac LGE MRI. The mint prediction is fitted inside a transparent whole-heart atlas for illustration.</p>
         <a class="text-link" href="#evidence" data-open-case="atrium">Inspect the cardiac case</a>
       </header>
     </section>

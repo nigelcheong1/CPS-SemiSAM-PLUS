@@ -28,5 +28,15 @@
     "citation": "https://doi.org/10.6084/m9.figshare.4214532.v5",
     "license": "CC BY 4.0",
     "manifest": "cdemris-post-p3/case.json"
+  },
+  {
+    "id": "cdemris-post-p5",
+    "dataset": "cDEMRIS",
+    "title": "Post-ablation p5",
+    "task": "atrium",
+    "origin": "Exploratory external case",
+    "citation": "https://doi.org/10.6084/m9.figshare.4214532.v5",
+    "license": "CC BY 4.0",
+    "manifest": "cdemris-post-p5/case.json"
   }
 ]
