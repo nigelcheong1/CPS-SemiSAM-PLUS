@@ -4,6 +4,8 @@
 
 CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset and a larger unlabelled MRI collection. A frozen medical foundation model responds to several prompts per unlabelled patch, and cross-prompt agreement helps the specialist learn from those responses. The thesis evaluates whole-tumour segmentation on BraTS 2019 FLAIR and left atrial cavity segmentation on the 2018 Left Atrium challenge.
 
+**[Open the live showcase](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/)** — Explore brain tumour and left atrium MRI cases in your browser. Compare SemiSAM+ and CPS-SemiSAM+ with expert reference masks, browse linked slices, and rotate the 3D segmentations. No sign-in or installation is needed.
+
 [Quick start](#quick-start) · [Showcase](#showcase) · [Architecture](#architecture) · [Results](#results) · [Reproduce the experiments](#reproduce-the-experiments) · [Citation](#citation)
 
 ![Evidence Atlas showing the input MRI, SemiSAM+ prediction, CPS-SemiSAM+ prediction and expert reference on the same slice](docs/images/evidence-atlas.png)
@@ -12,7 +14,8 @@ CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset an
 
 | What you want to do | What you need |
 | --- | --- |
-| Explore the precomputed showcase | [Node.js 24](https://nodejs.org/en/download) and a browser |
+| Open the [public showcase](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/) | A web browser |
+| Preview the showcase locally | [Node.js 24](https://nodejs.org/en/download) and a browser |
 | Run live segmentation | Node.js 24, [Python 3.11](https://www.python.org/downloads/), an NVIDIA GPU and compatible CUDA-enabled PyTorch |
 | Train or reproduce held-out scores | Python 3.10, NVIDIA GPU, the [prepared datasets](implementation/DATASET_LINKS.md) and the required checkpoints |
 
