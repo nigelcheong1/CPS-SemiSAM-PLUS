@@ -4,7 +4,7 @@
 
 CPS-SemiSAM+ trains a 3D segmentation specialist from a small labelled subset and a larger unlabelled MRI collection. A frozen medical foundation model responds to several prompts per unlabelled patch, and cross-prompt agreement helps the specialist learn from those responses. The thesis evaluates whole-tumour segmentation on BraTS 2019 FLAIR and left atrial cavity segmentation on the 2018 Left Atrium challenge.
 
-- **Open the online showcase** to compare five precomputed MRI examples in linked slices and 3D. You only need a browser. [Explore the examples](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/#explore)
+- **Open the online showcase** to compare five precomputed MRI examples in linked slices and 3D. You only need a browser. [Open Public Show Case](https://nigelcheong1.github.io/CPS-SemiSAM-PLUS/#explore)
 - **Run live segmentation locally** to predict masks from a supplied sample or a compatible scan on an NVIDIA GPU. [Local live demo setup](#run-live-segmentation-locally)
 - **Reproduce the experiments** to train a model, evaluate original checkpoints, or run the prompt diagnostics. [Experiment setup](#reproduce-the-experiments)
 
