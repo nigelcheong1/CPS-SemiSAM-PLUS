@@ -8,8 +8,8 @@
   <title>CPS-SemiSAM+ · From scan to mask</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="./fonts/fonts.css">
-  <script type="module" crossorigin src="./assets/index-CxQAxIyb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BGE4feA3.css">
+  <script type="module" crossorigin src="./assets/index-M84_TysQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DstzVLQH.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +43,7 @@
 
     <section class="shell method" id="method" aria-labelledby="method-title">
       <div class="method-grid">
-        <header><h2 id="method-title">How the student learns</h2><p>The examples use the two-labelled-case checkpoints trained for the BraTS and left atrium tasks.</p></header>
+        <header><h2 id="method-title">How the student learns</h2><p>The Evidence Atlas uses the two-labelled-case checkpoints trained for the BraTS and left atrium tasks.</p></header>
         <div class="method-detail">
           <div><h3>During training</h3><p>Cross-prompt stability uses agreement across SAM-assisted prompt variants to guide pseudo-label learning. Mean Teacher consistency and expert-supervised boundaries also guide the student.</p></div>
           <div><h3>During inference</h3><p>The frozen CPS 3D U-Net processes a prepared MRI in overlapping patches and combines them into one binary mask on the input grid.</p></div>
@@ -121,7 +121,7 @@
     <section class="shell live" id="explore" aria-labelledby="explore-title">
       <header class="section-intro">
         <h2 id="explore-title">Explore segmentation examples</h2>
-        <p>Choose an MRI case and compare precomputed masks from SemiSAM+, CPS-SemiSAM+ and the expert reference.</p>
+        <p>Choose an MRI case and compare two models against the expert reference. Each model option shows how many labelled scans were used for training.</p>
       </header>
       <form id="example-form" class="example-form form-controls" aria-labelledby="explore-title">
         <div class="example-fields">
@@ -133,8 +133,21 @@
             <label for="example-case">Case</label>
             <select id="example-case" disabled><option>Loading cases…</option></select>
           </div>
-          <button class="primary" type="submit" id="open-example" disabled>Open example</button>
         </div>
+        <fieldset class="example-models">
+          <legend>Models to compare</legend>
+          <div class="example-fields example-model-fields">
+            <div>
+              <label class="legend baseline" for="example-model-a"><i aria-hidden="true"></i>Model A</label>
+              <select id="example-model-a" disabled><option>Loading models…</option></select>
+            </div>
+            <div>
+              <label class="legend cps" for="example-model-b"><i aria-hidden="true"></i>Model B</label>
+              <select id="example-model-b" disabled><option>Loading models…</option></select>
+            </div>
+            <button class="primary" type="submit" id="open-example" disabled>Open comparison</button>
+          </div>
+        </fieldset>
         <div class="example-details" id="example-details" hidden>
           <p class="subtle" id="example-summary"></p>
           <div class="example-credits">
@@ -191,7 +204,7 @@
           <input type="range" min="0" max="100" step="1" value="50" data-comparison-divider>
         </div>
         <div class="split-labels">
-          <span class="baseline">SemiSAM+ baseline</span><span class="cps">CPS-SemiSAM+</span>
+          <span class="baseline" data-divider-baseline>SemiSAM+ baseline</span><span class="cps" data-divider-cps>CPS-SemiSAM+</span>
         </div>
         <label class="subtle" data-comparison-label>Drag the comparison divider or use the arrow keys</label>
       </div>

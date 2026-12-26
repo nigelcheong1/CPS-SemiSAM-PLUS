@@ -50,5 +50,95 @@
       "url": "./surface-reference.bin",
       "simplified": false
     }
-  }
+  },
+  "predictions": [
+    {
+      "model": "T-BASE-L1",
+      "family": "baseline",
+      "labelled": 1,
+      "dice": 0.14182714716436143,
+      "url": "models/T-BASE-L1.png",
+      "surface": {
+        "url": "models/T-BASE-L1.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L1",
+      "family": "cps",
+      "labelled": 1,
+      "dice": 0.33685151120190543,
+      "url": "models/T-CPS-L1.png",
+      "surface": {
+        "url": "models/T-CPS-L1.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L2",
+      "family": "baseline",
+      "labelled": 2,
+      "dice": 0.4328771304779651,
+      "url": "baseline.png",
+      "surface": {
+        "url": "./surface-baseline.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L2",
+      "family": "cps",
+      "labelled": 2,
+      "dice": 0.45759059143955644,
+      "url": "cps.png",
+      "surface": {
+        "url": "./surface-cps.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L3",
+      "family": "baseline",
+      "labelled": 3,
+      "dice": 0.3815989789843443,
+      "url": "models/T-BASE-L3.png",
+      "surface": {
+        "url": "models/T-BASE-L3.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L3",
+      "family": "cps",
+      "labelled": 3,
+      "dice": 0.3024751658946486,
+      "url": "models/T-CPS-L3.png",
+      "surface": {
+        "url": "models/T-CPS-L3.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-BASE-L5",
+      "family": "baseline",
+      "labelled": 5,
+      "dice": 0.320023977206284,
+      "url": "models/T-BASE-L5.png",
+      "surface": {
+        "url": "models/T-BASE-L5.bin",
+        "simplified": true
+      }
+    },
+    {
+      "model": "T-CPS-L5",
+      "family": "cps",
+      "labelled": 5,
+      "dice": 0.3476453575346564,
+      "url": "models/T-CPS-L5.png",
+      "surface": {
+        "url": "models/T-CPS-L5.bin",
+        "simplified": true
+      }
+    }
+  ]
 }

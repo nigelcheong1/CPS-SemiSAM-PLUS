@@ -60,5 +60,95 @@
     "baseline": 0.7547508248891606,
     "cps": 0.7734137790744018,
     "budget": "2/248"
-  }
+  },
+  "predictions": [
+    {
+      "model": "T-BASE-B1",
+      "family": "baseline",
+      "labelled": 1,
+      "dice": 0.7999389639124133,
+      "url": "models/T-BASE-B1.png",
+      "surface": {
+        "url": "models/T-BASE-B1.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B1",
+      "family": "cps",
+      "labelled": 1,
+      "dice": 0.8522591909664997,
+      "url": "models/T-CPS-B1.png",
+      "surface": {
+        "url": "models/T-CPS-B1.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B2",
+      "family": "baseline",
+      "labelled": 2,
+      "dice": 0.8516716628171737,
+      "url": "baseline.png",
+      "surface": {
+        "url": "./surface-baseline.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B2",
+      "family": "cps",
+      "labelled": 2,
+      "dice": 0.8756107870487784,
+      "url": "cps.png",
+      "surface": {
+        "url": "./surface-cps.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B3",
+      "family": "baseline",
+      "labelled": 3,
+      "dice": 0.8639087442428645,
+      "url": "models/T-BASE-B3.png",
+      "surface": {
+        "url": "models/T-BASE-B3.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B3",
+      "family": "cps",
+      "labelled": 3,
+      "dice": 0.8878698174226998,
+      "url": "models/T-CPS-B3.png",
+      "surface": {
+        "url": "models/T-CPS-B3.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-BASE-B5",
+      "family": "baseline",
+      "labelled": 5,
+      "dice": 0.8777892988712138,
+      "url": "models/T-BASE-B5.png",
+      "surface": {
+        "url": "models/T-BASE-B5.bin",
+        "simplified": false
+      }
+    },
+    {
+      "model": "T-CPS-B5",
+      "family": "cps",
+      "labelled": 5,
+      "dice": 0.8830155531442153,
+      "url": "models/T-CPS-B5.png",
+      "surface": {
+        "url": "models/T-CPS-B5.bin",
+        "simplified": false
+      }
+    }
+  ]
 }
