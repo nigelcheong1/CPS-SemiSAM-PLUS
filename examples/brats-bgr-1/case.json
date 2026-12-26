@@ -1,0 +1,64 @@
+{
+  "count": 138,
+  "width": 145,
+  "height": 172,
+  "columns": 10,
+  "focus": 88,
+  "key": "brain",
+  "dataset": "BraTS 2019",
+  "title": "Whole tumour",
+  "caseId": "BraTS19_CBICA_BGR_1",
+  "modality": "FLAIR MRI",
+  "shape": [
+    138,
+    172,
+    145
+  ],
+  "axis": 0,
+  "panels": [
+    {
+      "kind": "input",
+      "url": "input.webp"
+    },
+    {
+      "kind": "baseline",
+      "url": "baseline.png",
+      "dice": 0.8516716628171737,
+      "model": "T-BASE-B2"
+    },
+    {
+      "kind": "cps",
+      "url": "cps.png",
+      "dice": 0.8756107870487784,
+      "model": "T-CPS-B2"
+    },
+    {
+      "kind": "reference",
+      "url": "reference.png"
+    }
+  ],
+  "surfaces": {
+    "baseline": {
+      "url": "./surface-baseline.bin",
+      "simplified": false
+    },
+    "cps": {
+      "url": "./surface-cps.bin",
+      "simplified": false
+    },
+    "reference": {
+      "url": "./surface-reference.bin",
+      "simplified": false
+    },
+    "brain": {
+      "url": "./surface-brain.bin",
+      "simplified": false
+    }
+  },
+  "cohort": {
+    "cases": 60,
+    "baseline": 0.7547508248891606,
+    "cps": 0.7734137790744018,
+    "budget": "2/248"
+  }
+}

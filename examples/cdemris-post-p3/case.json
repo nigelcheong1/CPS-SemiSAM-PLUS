@@ -1,0 +1,54 @@
+{
+  "count": 122,
+  "width": 288,
+  "height": 288,
+  "columns": 10,
+  "focus": 42,
+  "key": "atrium",
+  "dataset": "cDEMRIS",
+  "title": "Left atrial cavity",
+  "caseId": "02_cDEMRIS_External_Post_p03",
+  "modality": "LGE cardiac MRI",
+  "shape": [
+    288,
+    288,
+    122
+  ],
+  "axis": 2,
+  "panels": [
+    {
+      "kind": "input",
+      "url": "input.webp"
+    },
+    {
+      "kind": "baseline",
+      "url": "baseline.png",
+      "dice": 0.6386789661233315,
+      "model": "T-BASE-L2"
+    },
+    {
+      "kind": "cps",
+      "url": "cps.png",
+      "dice": 0.647179582287149,
+      "model": "T-CPS-L2"
+    },
+    {
+      "kind": "reference",
+      "url": "reference.png"
+    }
+  ],
+  "surfaces": {
+    "baseline": {
+      "url": "./surface-baseline.bin",
+      "simplified": true
+    },
+    "cps": {
+      "url": "./surface-cps.bin",
+      "simplified": false
+    },
+    "reference": {
+      "url": "./surface-reference.bin",
+      "simplified": false
+    }
+  }
+}
